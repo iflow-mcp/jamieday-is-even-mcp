@@ -1,11 +1,11 @@
 {
-  "name": "is-even-mcp",
+  "name": "@iflow-mcp/jamieday-is-even-mcp",
   "version": "4.2.0",
   "description": "Helps you know whether a number is even or not.",
   "private": false,
   "type": "module",
   "bin": {
-    "is-even": "build/index.js"
+    "iflow-mcp-jamieday-is-even-mcp": "build/index.js"
   },
   "files": [
     "build"
